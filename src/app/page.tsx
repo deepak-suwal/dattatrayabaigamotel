@@ -4,13 +4,12 @@ import { useEffect } from "react";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Rooms from "@/components/Rooms";
-import Amenities from "@/components/Amenities";
 import Gallery from "@/components/Gallery";
 import Location from "@/components/Location";
 import Testimonials from "@/components/Testimonials";
 import Contact from "@/components/Contact";
 import BookingCTA from "@/components/BookingCTA";
-import { HOTEL } from "@/lib/constants";
+import { HOTEL, SITE_URL } from "@/lib/constants";
 
 export default function Home() {
   // Setup Intersection Observer for smooth scroll animations
@@ -39,6 +38,19 @@ export default function Home() {
     };
   }, []);
 
+  // Arriving from another page as "/#rooms": the browser's initial hash jump
+  // happens before the lazy images settle, so re-run it once layout is stable.
+  useEffect(() => {
+    if (!window.location.hash) return;
+    const target = document.querySelector(window.location.hash);
+    if (!target) return;
+    const id = window.setTimeout(
+      () => target.scrollIntoView({ behavior: "smooth" }),
+      100
+    );
+    return () => window.clearTimeout(id);
+  }, []);
+
   return (
     <>
       {/* JSON-LD Structured Data for Local Business/Hotel SEO */}
@@ -50,10 +62,17 @@ export default function Home() {
             "@type": "Hotel",
             "name": HOTEL.name,
             "description": HOTEL.description,
-            "image": "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=80",
+            "image": [
+              `${SITE_URL}/images/exterior-night.jpg`,
+              `${SITE_URL}/images/room-deluxe.jpg`,
+              `${SITE_URL}/images/reception.jpg`,
+            ],
+            "logo": `${SITE_URL}/images/logo.jpg`,
+            "slogan": HOTEL.tagline,
+            "email": HOTEL.email,
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "Maco Gali, Dattatraya",
+              "streetAddress": "Maco Gali, Dattatreya Square",
               "addressLocality": "Bhaktapur",
               "addressCountry": "NP",
             },
@@ -64,7 +83,7 @@ export default function Home() {
             },
             "telephone": HOTEL.phone,
             "priceRange": HOTEL.priceRange,
-            "url": "https://baigamotel.com",
+            "url": SITE_URL,
           }),
         }}
       />
@@ -81,11 +100,6 @@ export default function Home() {
         {/* Rooms Section */}
         <div className="animate-on-scroll">
           <Rooms />
-        </div>
-
-        {/* Amenities Section */}
-        <div className="animate-on-scroll">
-          <Amenities />
         </div>
 
         {/* Gallery Section */}

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { rooms, getRoomBySlug } from "@/data/rooms";
+import { HOTEL } from "@/lib/constants";
 
 interface RoomPageProps {
   params: Promise<{ slug: string }>;
@@ -22,7 +23,7 @@ export default async function RoomPage({ params }: RoomPageProps) {
 
   // Preselected WhatsApp text
   const waEnquiryText = encodeURIComponent(
-    `Hello! I would like to book the ${room.name} at Dattatraya Baiga Motel.`
+    `Hello! I would like to book the ${room.name} at ${HOTEL.name}.`
   );
 
   return (
@@ -31,7 +32,7 @@ export default async function RoomPage({ params }: RoomPageProps) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
         <Link
           href="/"
-          className="inline-flex items-center gap-2 text-sm font-semibold text-green hover:text-green-light transition-colors"
+          className="inline-flex items-center gap-2 text-sm font-semibold text-clay hover:text-clay-light transition-colors"
         >
           <svg
             width="18"
@@ -51,7 +52,7 @@ export default async function RoomPage({ params }: RoomPageProps) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Title Block */}
         <div className="mb-10">
-          <span className="text-gold font-bold uppercase tracking-widest text-xs mb-2 block">
+          <span className="text-gold-dark font-bold uppercase tracking-widest text-xs mb-2 block">
             {room.subtitle}
           </span>
           <h1 className="font-heading text-4xl sm:text-5xl font-bold text-brown">
@@ -65,6 +66,8 @@ export default async function RoomPage({ params }: RoomPageProps) {
           <div className="lg:col-span-8 rounded-3xl overflow-hidden shadow-lg" style={{ height: "420px" }}>
             <img
               src={room.image}
+              width={1400}
+              height={900}
               alt={room.name}
               className="w-full h-full object-cover"
               loading="eager"
@@ -81,6 +84,8 @@ export default async function RoomPage({ params }: RoomPageProps) {
               >
                 <img
                   src={img}
+                  width={1200}
+                  height={900}
                   alt={`${room.name} detail view`}
                   className="w-full h-full object-cover"
                   loading="lazy"
@@ -111,7 +116,7 @@ export default async function RoomPage({ params }: RoomPageProps) {
                   key={index}
                   className="flex items-center gap-2.5 text-brown-light text-sm"
                 >
-                  <div className="w-5 h-5 rounded-full bg-green/10 flex items-center justify-center text-green shrink-0">
+                  <div className="w-5 h-5 rounded-full bg-clay/10 flex items-center justify-center text-clay shrink-0">
                     <svg
                       width="12"
                       height="12"
@@ -137,7 +142,7 @@ export default async function RoomPage({ params }: RoomPageProps) {
                   <span className="text-xs text-brown-light uppercase tracking-wider block">
                     Rate per night
                   </span>
-                  <span className="font-heading text-3xl font-bold text-green">
+                  <span className="font-heading text-3xl font-bold text-clay">
                     {room.priceFormatted}
                   </span>
                 </div>
@@ -167,10 +172,10 @@ export default async function RoomPage({ params }: RoomPageProps) {
               {/* Booking Actions */}
               <div className="space-y-4">
                 <a
-                  href={`https://wa.me/97716610000?text=${waEnquiryText}`}
+                  href={`https://wa.me/${HOTEL.whatsapp}?text=${waEnquiryText}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-glow w-full text-center bg-green text-white py-3.5 rounded-full font-semibold hover:bg-green-light transition-colors flex items-center justify-center gap-2 text-sm shadow-sm"
+                  className="btn-glow w-full text-center bg-gold text-brown py-3.5 rounded-full font-semibold hover:bg-gold-light transition-colors flex items-center justify-center gap-2 text-sm shadow-sm"
                 >
                   <svg
                     width="18"
@@ -189,7 +194,7 @@ export default async function RoomPage({ params }: RoomPageProps) {
                   href="/#contact"
                   className="w-full text-center border-2 border-brown/30 text-brown py-3.5 rounded-full font-semibold hover:bg-brown/5 transition-colors block text-sm bg-white"
                 >
-                  Send Inquiry Form
+                  Call or Email Us
                 </Link>
               </div>
 

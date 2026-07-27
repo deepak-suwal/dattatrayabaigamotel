@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { HOTEL, NAV_LINKS, SOCIAL_LINKS } from "@/lib/constants";
+import { HOTEL, LOGO, NAV_LINKS, SOCIAL_LINKS } from "@/lib/constants";
 import { rooms } from "@/data/rooms";
 
 export default function Footer() {
@@ -11,13 +11,15 @@ export default function Footer() {
           
           {/* Brand Info */}
           <div>
-            <div className="flex items-center gap-3 mb-6">
-              <div className="w-10 h-10 rounded-full bg-green flex items-center justify-center text-white font-heading font-bold text-lg">
-                D
-              </div>
-              <span className="font-heading text-lg font-bold text-white">
-                {HOTEL.name}
-              </span>
+            <div className="bg-white/95 rounded-2xl p-4 mb-6 inline-block">
+              <img
+                src={LOGO.full}
+                width={1400}
+                height={1086}
+                alt={HOTEL.name}
+                className="w-full max-w-[220px] h-auto"
+                loading="lazy"
+              />
             </div>
             <p className="text-white/70 text-sm leading-relaxed mb-6">
               {HOTEL.description}
@@ -116,7 +118,11 @@ export default function Footer() {
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="text-gold shrink-0">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
                 </svg>
-                <a href={`tel:${HOTEL.phone}`} className="hover:underline">{HOTEL.phone}</a>
+                <span className="flex flex-col gap-1">
+                  <a href={`tel:${HOTEL.phone.replace(/\s/g, "")}`} className="hover:underline">{HOTEL.phone}</a>
+                  <a href={`tel:${HOTEL.phoneAlt.replace(/\s/g, "")}`} className="hover:underline">{HOTEL.phoneAlt}</a>
+                  <a href={`tel:${HOTEL.phoneAlt2.replace(/\s/g, "")}`} className="hover:underline">{HOTEL.phoneAlt2}</a>
+                </span>
               </li>
               <li className="flex items-start gap-3">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="text-gold shrink-0">
@@ -134,8 +140,8 @@ export default function Footer() {
         <div className="border-t border-white/10 pt-8 mt-12 text-center text-xs text-white/50 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p>© {new Date().getFullYear()} {HOTEL.name}. All rights reserved.</p>
           <div className="flex gap-6">
-            <Link href="/" className="hover:text-gold transition-colors">Privacy Policy</Link>
-            <Link href="/" className="hover:text-gold transition-colors">Terms of Service</Link>
+            <Link href="/privacy" className="hover:text-gold transition-colors">Privacy Policy</Link>
+            <Link href="/terms" className="hover:text-gold transition-colors">Terms of Service</Link>
           </div>
         </div>
 

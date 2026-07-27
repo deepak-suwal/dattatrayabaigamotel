@@ -15,9 +15,11 @@ export default function About() {
             {/* Main large image */}
             <div className="col-span-2 img-zoom rounded-2xl shadow-xl overflow-hidden" style={{ height: "320px" }}>
               <img
-                src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80"
-                alt="Ancient Bhaktapur streets"
-                className="w-full h-full object-cover"
+                src="/images/exterior-night.jpg"
+                width={900}
+                height={1200}
+                alt="The red-brick facade of Dattatreya Baiga Hotel on Maco Gali"
+                className="w-full h-full object-cover object-[center_38%]"
                 loading="eager"
               />
             </div>
@@ -25,24 +27,28 @@ export default function About() {
             {/* Secondary images */}
             <div className="img-zoom rounded-2xl shadow-lg overflow-hidden" style={{ height: "200px" }}>
               <img
-                src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80"
-                alt="Hotel cozy sitting area"
+                src="/images/reception.jpg"
+                width={1200}
+                height={900}
+                alt="Reception desk and welcome lounge"
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
             </div>
             <div className="img-zoom rounded-2xl shadow-lg overflow-hidden" style={{ height: "200px" }}>
               <img
-                src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80"
-                alt="Comfortable hotel room"
+                src="/images/room-deluxe.jpg"
+                width={1400}
+                height={900}
+                alt="Deluxe Room with queen bed and writing desk"
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
             </div>
 
             {/* Experience badge */}
-            <div className="absolute -bottom-6 -right-6 bg-green text-white p-6 rounded-2xl shadow-2xl hidden sm:block max-w-[180px] text-center">
-              <span className="block font-heading text-4xl font-bold text-gold">5★</span>
+            <div className="absolute -bottom-6 -right-6 bg-clay text-white p-6 rounded-2xl shadow-2xl hidden sm:block max-w-[180px] text-center">
+              <span className="block font-heading text-4xl font-bold text-gold-light">5★</span>
               <span className="text-xs uppercase tracking-widest font-semibold text-white/90">
                 Hospitality Experience
               </span>
@@ -51,39 +57,39 @@ export default function About() {
 
           {/* Right Column: Text */}
           <div className="flex flex-col justify-center">
-            <span className="text-gold font-bold uppercase tracking-widest text-sm mb-3 block">
+            <span className="text-gold-dark font-bold uppercase tracking-widest text-sm mb-3 block">
               Discover Our Story
             </span>
             <h2 className="font-heading text-4xl sm:text-5xl font-bold text-brown mb-6 leading-tight">
-              An Oasis of Culture in <span className="text-green">Bhaktapur</span>
+              An Oasis of Culture in <span className="text-clay">Bhaktapur</span>
             </h2>
 
             <div className="w-20 h-1 bg-gold mb-8" />
 
             <p className="text-brown-light leading-relaxed mb-6">
-              Nestled inside the winding heritage alleys of Maco Gali, just steps away from the iconic Dattatraya Temple, {HOTEL.name} invites you to travel back in time. Bhaktapur, the &ldquo;City of Devotees,&rdquo; is renowned for its preservation of ancient Newari arts, pottery, and breathtaking pagoda architecture.
+              Nestled inside the winding heritage alleys of Maco Gali, a few minutes&rsquo; walk from the iconic Dattatreya Temple, {HOTEL.name} invites you to travel back in time. Bhaktapur, the &ldquo;City of Devotees,&rdquo; is renowned for its preservation of ancient Newari arts, pottery, and breathtaking pagoda architecture.
             </p>
 
             <p className="text-brown-light leading-relaxed mb-8">
-              At Baiga Motel, we share this rich heritage with you. Our property is designed as a tribute to traditional craftsmanship, showcasing exposed red brick, detailed hand-carved wood windows, and local artifacts. We offer an affordable, serene sanctuary where modern comforts meet the soul of Nepal.
+              At Baiga Hotel, we share this rich heritage with you. Our property is designed as a tribute to traditional craftsmanship, showcasing exposed red brick, detailed hand-carved wood windows, and local artifacts. We offer an affordable, serene sanctuary where modern comforts meet the soul of Nepal.
             </p>
 
             {/* Core Values / Highlights */}
             <div className="grid grid-cols-2 gap-6 mb-8">
               <div className="flex items-start gap-3">
-                <div className="w-10 h-10 rounded-full bg-green/10 flex items-center justify-center text-green shrink-0">
+                <div className="w-10 h-10 rounded-full bg-clay/10 flex items-center justify-center text-clay shrink-0">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                   </svg>
                 </div>
                 <div>
                   <h3 className="font-semibold text-brown text-base">Perfect Location</h3>
-                  <p className="text-xs text-brown-light">Maco Gali, Dattatraya Square</p>
+                  <p className="text-xs text-brown-light">Maco Gali, Dattatreya Square</p>
                 </div>
               </div>
 
               <div className="flex items-start gap-3">
-                <div className="w-10 h-10 rounded-full bg-green/10 flex items-center justify-center text-green shrink-0">
+                <div className="w-10 h-10 rounded-full bg-clay/10 flex items-center justify-center text-clay shrink-0">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <circle cx="12" cy="12" r="10" />
                     <polyline points="12 6 12 12 16 14" />

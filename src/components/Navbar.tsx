@@ -2,11 +2,18 @@
 
 import { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
-import { HOTEL, NAV_LINKS } from "@/lib/constants";
+import { usePathname } from "next/navigation";
+import { HOTEL, LOGO, NAV_LINKS } from "@/lib/constants";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const pathname = usePathname();
+
+  // Only the home page has a dark hero behind the navbar; every other page
+  // has a light background, so the bar must stay solid to remain legible.
+  const isHome = pathname === "/";
+  const isSolid = isHome ? isScrolled || isMobileMenuOpen : true;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -16,41 +23,56 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  // Section anchors only exist on the home page; elsewhere let the browser
+  // follow "/#section" so it navigates home first.
   const handleNavClick = useCallback(
     (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
-      e.preventDefault();
       setIsMobileMenuOpen(false);
+      if (!href.startsWith("#")) return;
       const target = document.querySelector(href);
       if (target) {
+        e.preventDefault();
         target.scrollIntoView({ behavior: "smooth" });
       }
     },
     []
   );
 
+  const sectionHref = (href: string) => (isHome ? href : `/${href}`);
+
   return (
     <nav
       id="navbar"
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-        isScrolled || isMobileMenuOpen ? "navbar-solid" : "navbar-transparent"
+        isSolid ? "navbar-solid" : "navbar-transparent"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-full bg-green flex items-center justify-center text-white font-heading font-bold text-lg group-hover:bg-green-light transition-colors">
-              D
-            </div>
-            <div>
+            <img
+              src={LOGO.mark}
+              width={1400}
+              height={1400}
+              alt=""
+              aria-hidden="true"
+              className="w-11 h-11 rounded-full object-cover ring-1 ring-gold/40 shadow-sm group-hover:ring-gold transition-all"
+            />
+            <div className="leading-tight">
               <span
-                className={`font-heading text-lg font-bold transition-colors ${
-                  isScrolled || isMobileMenuOpen
-                    ? "text-brown"
-                    : "text-white"
+                className={`font-heading text-base sm:text-lg font-bold block transition-colors ${
+                  isSolid ? "text-brown" : "text-white"
                 }`}
               >
                 {HOTEL.name}
+              </span>
+              <span
+                className={`hidden sm:block text-[10px] uppercase tracking-[0.18em] transition-colors ${
+                  isSolid ? "text-brown-light/70" : "text-white/70"
+                }`}
+              >
+                Bhaktapur, Nepal
               </span>
             </div>
           </Link>
@@ -60,19 +82,21 @@ export default function Navbar() {
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
-                href={link.href}
+                href={sectionHref(link.href)}
                 onClick={(e) => handleNavClick(e, link.href)}
-                className={`text-sm font-medium tracking-wide transition-colors hover:text-gold ${
-                  isScrolled ? "text-brown-light" : "text-white/90"
+                className={`text-sm font-medium tracking-wide transition-colors ${
+                  isSolid
+                    ? "text-brown-light hover:text-clay"
+                    : "text-white/90 hover:text-gold"
                 }`}
               >
                 {link.label}
               </a>
             ))}
             <a
-              href="#contact"
+              href={sectionHref("#contact")}
               onClick={(e) => handleNavClick(e, "#contact")}
-              className="btn-glow bg-green text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-green-light transition-colors"
+              className="btn-glow bg-gold text-brown px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-gold-light transition-colors"
             >
               Book Now
             </a>
@@ -83,9 +107,7 @@ export default function Navbar() {
             id="mobile-menu-toggle"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             className={`lg:hidden p-2 rounded-lg transition-colors ${
-              isScrolled || isMobileMenuOpen
-                ? "text-brown"
-                : "text-white"
+              isSolid ? "text-brown" : "text-white"
             }`}
             aria-label="Toggle menu"
             aria-expanded={isMobileMenuOpen}
@@ -127,17 +149,17 @@ export default function Navbar() {
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
-              href={link.href}
+              href={sectionHref(link.href)}
               onClick={(e) => handleNavClick(e, link.href)}
-              className="block text-brown-light hover:text-green font-medium py-2 transition-colors"
+              className="block text-brown-light hover:text-clay font-medium py-2 transition-colors"
             >
               {link.label}
             </a>
           ))}
           <a
-            href="#contact"
+            href={sectionHref("#contact")}
             onClick={(e) => handleNavClick(e, "#contact")}
-            className="block text-center bg-green text-white px-6 py-3 rounded-full font-semibold hover:bg-green-light transition-colors mt-4"
+            className="block text-center bg-gold text-brown px-6 py-3 rounded-full font-semibold hover:bg-gold-light transition-colors mt-4"
           >
             Book Now
           </a>

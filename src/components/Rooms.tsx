@@ -1,4 +1,5 @@
 import { rooms } from "@/data/rooms";
+import { HOTEL } from "@/lib/constants";
 import RoomCard from "./RoomCard";
 
 export default function Rooms() {
@@ -8,11 +9,11 @@ export default function Rooms() {
         
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <span className="text-gold font-bold uppercase tracking-widest text-sm mb-3 block">
+          <span className="text-gold-dark font-bold uppercase tracking-widest text-sm mb-3 block">
             Our Accommodations
           </span>
           <h2 className="font-heading text-4xl sm:text-5xl font-bold text-brown mb-4">
-            Luxurious Rooms & Suites
+            Comfortable Rooms & Fair Rates
           </h2>
           <div className="ornament" />
           <p className="text-brown-light text-sm sm:text-base mt-4">
@@ -35,7 +36,7 @@ export default function Rooms() {
             Need customized accommodation or group booking?
           </p>
           <p>
-            Please contact us directly at <span className="text-green font-bold">+977-1-6610000</span> or email us at <span className="text-green font-bold">info@baigamotel.com</span>. We provide customized packages and special rates for long-term stays.
+            Please contact us directly at <span className="text-clay font-bold">{HOTEL.phone}</span> or email us at <span className="text-clay font-bold">{HOTEL.email}</span>. We provide customized packages and special rates for long-term stays.
           </p>
         </div>
 

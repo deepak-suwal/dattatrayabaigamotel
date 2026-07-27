@@ -3,7 +3,7 @@ import { Playfair_Display, Inter } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import "./globals.css";
-import { HOTEL } from "@/lib/constants";
+import { HOTEL, SITE_URL } from "@/lib/constants";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -25,29 +25,36 @@ export const metadata: Metadata = {
   description: HOTEL.description,
   keywords: [
     "Bhaktapur Hotel",
-    "Motel in Bhaktapur",
-    "Dattatraya Baiga Motel",
+    "Dattatreya Baiga Hotel",
     "Bhaktapur Nepal Accommodation",
     "Boutique Hotel Nepal",
     "Maco Gali",
-    "Dattatraya Square Hotel",
+    "Dattatreya Square Hotel",
     "Affordable Hotel Bhaktapur",
     "Newari Heritage Stay",
   ],
-  authors: [{ name: "Dattatraya Baiga Motel" }],
-  creator: "Dattatraya Baiga Motel",
-  publisher: "Dattatraya Baiga Motel",
-  metadataBase: new URL("https://baigamotel.com"),
+  authors: [{ name: "Dattatreya Baiga Hotel" }],
+  creator: "Dattatreya Baiga Hotel",
+  publisher: "Dattatreya Baiga Hotel",
+  metadataBase: new URL(SITE_URL),
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: `${HOTEL.name} - Boutique Hotel in Bhaktapur, Nepal`,
     description: HOTEL.description,
-    url: "https://baigamotel.com",
+    url: SITE_URL,
     siteName: HOTEL.name,
     locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: "/images/entrance.jpg",
+        width: 1400,
+        height: 700,
+        alt: `${HOTEL.name} — ${HOTEL.tagline}`,
+      },
+    ],
   },
 };
 
