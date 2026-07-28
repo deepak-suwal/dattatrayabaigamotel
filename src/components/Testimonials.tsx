@@ -7,7 +7,7 @@ export default function Testimonials() {
         
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <span className="text-gold font-bold uppercase tracking-widest text-sm mb-3 block">
+          <span className="text-gold-dark font-bold uppercase tracking-widest text-sm mb-3 block">
             Guest Reviews
           </span>
           <h2 className="font-heading text-4xl sm:text-5xl font-bold text-brown mb-4">
@@ -28,7 +28,7 @@ export default function Testimonials() {
             >
               <div>
                 {/* Rating stars */}
-                <div className="flex gap-1 mb-6 text-gold">
+                <div className="flex gap-1 mb-6 text-gold-dark">
                   {Array.from({ length: testimonial.rating }).map((_, i) => (
                     <svg
                       key={i}
@@ -51,7 +51,7 @@ export default function Testimonials() {
               {/* Guest Profile */}
               <div className="flex items-center gap-4 mt-auto border-t border-cream pt-6">
                 {/* Avatar */}
-                <div className="w-12 h-12 rounded-full bg-green text-white font-bold flex items-center justify-center text-sm shrink-0">
+                <div className="w-12 h-12 rounded-full bg-clay text-white font-bold flex items-center justify-center text-sm shrink-0">
                   {testimonial.avatar}
                 </div>
                 <div>

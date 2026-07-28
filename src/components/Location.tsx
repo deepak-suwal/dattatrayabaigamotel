@@ -7,7 +7,7 @@ export default function Location() {
         
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <span className="text-gold font-bold uppercase tracking-widest text-sm mb-3 block">
+          <span className="text-gold-dark font-bold uppercase tracking-widest text-sm mb-3 block">
             Our Location
           </span>
           <h2 className="font-heading text-4xl sm:text-5xl font-bold text-brown mb-4">
@@ -15,7 +15,7 @@ export default function Location() {
           </h2>
           <div className="ornament" />
           <p className="text-brown-light text-sm sm:text-base mt-4">
-            We are located in Maco Gali, right next to the historic Dattatraya Square in Bhaktapur. Explore temples, pottery markets, and ancient alleys steps from your room.
+            We are located in Maco Gali, a short walk east of the historic Dattatreya Square in Bhaktapur. Temples, pottery markets, and ancient alleys are all within easy reach of your room.
           </p>
         </div>
 
@@ -31,7 +31,7 @@ export default function Location() {
               allowFullScreen={true}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Dattatraya Baiga Motel Location Map"
+              title="Dattatreya Baiga Hotel Location Map"
               className="absolute inset-0 w-full h-full"
             />
           </div>
@@ -40,7 +40,7 @@ export default function Location() {
           <div className="lg:col-span-5 flex flex-col justify-between bg-white rounded-3xl p-8 border border-cream shadow-md">
             <div>
               <h3 className="font-heading text-2xl font-bold text-brown mb-6 flex items-center gap-3">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="text-green">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="text-clay">
                   <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                   <circle cx="12" cy="10" r="3" />
                 </svg>
@@ -49,11 +49,11 @@ export default function Location() {
               
               <div className="space-y-4 mb-8">
                 <div>
-                  <h4 className="text-xs uppercase tracking-wider font-bold text-gold mb-1">Address</h4>
+                  <h4 className="text-xs uppercase tracking-wider font-bold text-gold-dark mb-1">Address</h4>
                   <p className="text-brown text-base">{HOTEL.address}</p>
                 </div>
                 <div>
-                  <h4 className="text-xs uppercase tracking-wider font-bold text-gold mb-1">Contact Details</h4>
+                  <h4 className="text-xs uppercase tracking-wider font-bold text-gold-dark mb-1">Contact Details</h4>
                   <p className="text-brown text-base font-medium">{HOTEL.phone}</p>
                   <p className="text-brown-light text-sm">{HOTEL.email}</p>
                 </div>
@@ -77,10 +77,10 @@ export default function Location() {
 
             <div className="mt-8 pt-6 border-t border-beige">
               <a
-                href={`https://maps.google.com/?q=${encodeURIComponent(HOTEL.address)}`}
+                href={HOTEL.googleMapsPlaceUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-glow w-full text-center bg-green text-white py-3.5 rounded-full font-semibold hover:bg-green-light transition-colors block text-sm"
+                className="btn-glow w-full text-center bg-gold text-brown py-3.5 rounded-full font-semibold hover:bg-gold-light transition-colors block text-sm"
               >
                 Get Directions on Google Maps
               </a>

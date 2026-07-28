@@ -1,17 +1,19 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-white: #FDFCFA;
-  --color-beige: #F5F0E8;
-  --color-cream: #EDE6D6;
-  --color-brown: #3B2314;
-  --color-brown-light: #6B4A30;
-  --color-green: #2D5A3D;
-  --color-green-light: #3A7A52;
-  --color-green-dark: #1E3D2A;
-  --color-gold: #C8A951;
-  --color-gold-light: #E0C97A;
-  --color-gold-dark: #A88B3A;
+  /* Palette sampled from the hotel logo. The mark is a warm monochrome —
+     every pigment in it sits between hue 24° and 38° — so the whole system
+     is built on that amber/chestnut family. There is no green in the logo. */
+  --color-white: #FDFBF7;  /* warm paper, matches the logo card ground */
+  --color-beige: #F6EEE1;  /* logo background cream */
+  --color-cream: #E8DBC5;  /* borders and raised surfaces */
+  --color-brown: #2B1608;  /* deepest pigment in the emblem — body text, dark panels */
+  --color-brown-light: #6B4526; /* mid-brown of the pagoda woodwork — muted text */
+  --color-clay: #7A431C;   /* chestnut accent — icons, emphasis, badges */
+  --color-clay-light: #9A5A2A;
+  --color-gold: #C2934F;   /* the emblem's gilding — primary actions */
+  --color-gold-light: #DEBB80;
+  --color-gold-dark: #7A5A22; /* darkened so gold TEXT clears AA on cream/beige */
 
   --font-heading: "Playfair Display", serif;
   --font-body: "Inter", sans-serif;
@@ -179,6 +181,6 @@ body {
 
 /* Focus styles for accessibility */
 *:focus-visible {
-  outline: 2px solid var(--color-green);
+  outline: 2px solid var(--color-clay);
   outline-offset: 2px;
 }

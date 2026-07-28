@@ -1,151 +1,151 @@
 export const HOTEL = {
-  name: "Dattatraya Baiga Motel",
-  tagline: "Where Heritage Meets Comfort",
+  name: "Dattatreya Baiga Hotel",
+  shortName: "Dattatreya Baiga",
+  tagline: "Heritage Roots. Modern Comfort. Warm Hospitality.",
   description:
-    "Experience the charm of ancient Bhaktapur from the heart of Dattatraya Square. A boutique motel offering warm hospitality, modern comforts, and authentic Newari heritage.",
-  address: "Maco Gali, Dattatraya, Bhaktapur, Nepal",
-  phone: "+977-1-6610000",
-  whatsapp: "+9771-6610000",
-  email: "info@baigamotel.com",
+    "Experience the charm of ancient Bhaktapur from a quiet lane near Dattatreya Square. A boutique hotel offering warm hospitality, modern comforts, and authentic Newari heritage.",
+  address: "Maco Gali, Dattatreya Square, Bhaktapur, Nepal",
+  phone: "+977 9860335861",
+  phoneAlt: "+977 9849576997",
+  phoneAlt2: "+977 9761807724",
+  whatsapp: "9779860335861",
+  email: "dilipbasukala99@gmail.com",
   checkIn: "2:00 PM",
   checkOut: "11:00 AM",
-  priceRange: "NPR 1,500 – NPR 2,500",
+  priceRange: "NPR 1,500 – NPR 2,000",
+  // Embedded map centred on the hotel's verified Google Maps listing
   googleMapsUrl:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.123456!2d85.4282!3d27.6726!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sDattatraya+Square!5e0!3m2!1sen!2snp!4v1234567890",
+    "https://maps.google.com/maps?q=27.672872,85.4353302&hl=en&z=17&output=embed",
+  // Short link to the Google Maps listing (used for "Get Directions")
+  googleMapsPlaceUrl: "https://maps.app.goo.gl/wUHDcXGhx1geHKvt5",
   coordinates: {
-    lat: 27.6726,
-    lng: 85.4282,
+    lat: 27.672872,
+    lng: 85.4353302,
   },
+} as const;
+
+// Single source of truth for absolute URLs (canonical tags, OpenGraph,
+// JSON-LD, sitemap, robots). CHANGE THIS to the real domain before launch —
+// it is currently a placeholder and does not resolve.
+export const SITE_URL = "https://dattatreyabaiga.com";
+
+export const LOGO = {
+  full: "/images/logo.jpg",
+  mark: "/images/logo-mark.jpg",
 } as const;
 
 export const NAV_LINKS = [
   { label: "Home", href: "#home" },
   { label: "About", href: "#about" },
   { label: "Rooms", href: "#rooms" },
-  { label: "Amenities", href: "#amenities" },
   { label: "Gallery", href: "#gallery" },
   { label: "Location", href: "#location" },
   { label: "Contact", href: "#contact" },
 ] as const;
 
 export const SOCIAL_LINKS = {
-  facebook: "https://facebook.com/baigamotel",
-  instagram: "https://instagram.com/baigamotel",
-  tripadvisor: "https://tripadvisor.com/baigamotel",
+  facebook: "https://facebook.com/dattatreyabaigahotel",
+  instagram: "https://instagram.com/dattatreyabaigahotel",
+  tripadvisor: "https://tripadvisor.com/dattatreyabaigahotel",
 } as const;
-
-export const AMENITIES = [
-  {
-    icon: "wifi",
-    title: "Free Wi-Fi",
-    description: "High-speed internet throughout the property",
-  },
-  {
-    icon: "shower",
-    title: "Hot Water",
-    description: "24/7 hot water supply in all rooms",
-  },
-  {
-    icon: "mountain",
-    title: "Rooftop Terrace",
-    description: "Stunning views of Dattatraya Square and mountains",
-  },
-  {
-    icon: "utensils",
-    title: "Restaurant",
-    description: "Authentic Newari and international cuisine",
-  },
-  {
-    icon: "car",
-    title: "Airport Transfer",
-    description: "Convenient pickup and drop-off service",
-  },
-  {
-    icon: "map",
-    title: "Tour Assistance",
-    description: "Guided tours of Bhaktapur heritage sites",
-  },
-  {
-    icon: "shield",
-    title: "24/7 Security",
-    description: "Round-the-clock security for your peace of mind",
-  },
-  {
-    icon: "leaf",
-    title: "Garden Courtyard",
-    description: "Peaceful green space for relaxation",
-  },
-] as const;
 
 export const TESTIMONIALS = [
   {
-    name: "Sarah Mitchell",
-    country: "Australia",
+    name: "Krishna Ram Prajapati",
+    country: "Nepal",
     rating: 5,
-    text: "An absolute gem in the heart of Bhaktapur! The rooftop views of Dattatraya Square at sunset were unforgettable. The staff went above and beyond to make our stay special.",
-    avatar: "SM",
+    text: "An absolute gem in the heart of Bhaktapur! The rooftop views of Dattatreya Square at sunset were unforgettable. The staff went above and beyond to make our stay special.",
+    avatar: "KP",
   },
   {
-    name: "Marco Rossi",
-    country: "Italy",
+    name: "Prajwal Chhusbaga",
+    country: "Nepal",
     rating: 5,
-    text: "Perfect location for exploring Bhaktapur's ancient architecture. The rooms are clean and comfortable, and the Newari food at the restaurant was the best we had in Nepal.",
-    avatar: "MR",
+    text: "Perfect location for exploring Bhaktapur's ancient architecture. The rooms are clean and comfortable, and the staff are genuinely welcoming.",
+    avatar: "PC",
   },
   {
-    name: "Yuki Tanaka",
-    country: "Japan",
+    name: "Niroj Bati",
+    country: "Nepal",
     rating: 4,
     text: "Wonderful hospitality and such a beautiful heritage building. Waking up to the sounds of temple bells and the view of pagoda rooftops was magical. Highly recommended!",
-    avatar: "YT",
+    avatar: "NB",
   },
   {
-    name: "David Chen",
-    country: "Canada",
+    name: "Amar Krishna Basi",
+    country: "Nepal",
     rating: 5,
-    text: "Best value hotel in Bhaktapur! The location right at Dattatraya Square is unbeatable. The staff helped arrange a pottery workshop which was the highlight of our trip.",
-    avatar: "DC",
+    text: "Best value hotel in Bhaktapur! An easy walk to Dattatreya Square and the old town. The staff helped arrange a pottery workshop which was the highlight of our trip.",
+    avatar: "AB",
   },
 ] as const;
 
 export const GALLERY_IMAGES = [
   {
-    src: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80",
-    alt: "Temple square in Nepal",
+    src: "/images/entrance.jpg",
+    width: 1400,
+    height: 700,
+    alt: "The hotel entrance on Maco Gali at dusk",
     span: "large",
   },
   {
-    src: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80",
-    alt: "Cozy hotel room interior",
+    src: "/images/room-deluxe.jpg",
+    width: 1400,
+    height: 900,
+    alt: "Deluxe Room with queen bed and writing desk",
     span: "normal",
   },
   {
-    src: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&q=80",
-    alt: "Hotel room with comfortable bedding",
+    src: "/images/reception.jpg",
+    width: 1200,
+    height: 900,
+    alt: "Reception desk and welcome lounge",
     span: "normal",
   },
   {
-    src: "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&q=80",
-    alt: "Rooftop terrace with mountain views",
+    src: "/images/room-standard.jpg",
+    width: 1400,
+    height: 900,
+    alt: "Standard Room with warm terracotta walls",
     span: "large",
   },
   {
-    src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80",
-    alt: "Restaurant dining area",
+    src: "/images/lounge-blue.jpg",
+    width: 1200,
+    height: 900,
+    alt: "Quiet seating corner on the ground floor",
     span: "normal",
   },
   {
-    src: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80",
-    alt: "Hotel exterior at dusk",
+    src: "/images/exterior-night.jpg",
+    width: 900,
+    height: 1200,
+    alt: "The red-brick facade lit up at night",
+    span: "normal",
+  },
+  {
+    src: "/images/lounge.jpg",
+    width: 1200,
+    height: 900,
+    alt: "Guest lounge with sofa seating",
+    span: "normal",
+  },
+  {
+    src: "/images/bed-detail.jpg",
+    width: 1000,
+    height: 1200,
+    alt: "Freshly made bed with pressed linen",
     span: "normal",
   },
 ] as const;
 
+// Ordered nearest-first. Walking times derived from the hotel's verified map
+// pin (27.672872, 85.4353302) plus a detour allowance for the old-town alleys.
 export const LANDMARKS = [
-  { name: "Dattatraya Temple", distance: "1 min walk" },
-  { name: "Bhaktapur Durbar Square", distance: "10 min walk" },
-  { name: "Pottery Square", distance: "5 min walk" },
-  { name: "Nyatapola Temple", distance: "12 min walk" },
-  { name: "Peacock Window", distance: "3 min walk" },
-  { name: "Tribhuvan International Airport", distance: "30 min drive" },
+  { name: "Peacock Window", distance: "5 min walk" },
+  { name: "Dattatreya Temple", distance: "5 min walk" },
+  { name: "Nyatapola Temple", distance: "10 min walk" },
+  { name: "Pottery Square", distance: "12 min walk" },
+  { name: "Bhaktapur Durbar Square", distance: "12 min walk" },
+  { name: "Tribhuvan International Airport", distance: "40 min drive" },
 ] as const;
