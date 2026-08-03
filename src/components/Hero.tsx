@@ -74,7 +74,7 @@ Contact Us
               / night
             </span>
             <span className="hidden sm:inline text-white/20">|</span>
-            <span>5 min walk to Dattatreya Square</span>
+            <span>2 min walk to Dattatreya Square</span>
           </div>
         </div>
       </div>
