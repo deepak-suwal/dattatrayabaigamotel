@@ -3,7 +3,7 @@ import { HOTEL } from "@/lib/constants";
 // Booking runs entirely through WhatsApp / phone / email — there is no server
 // to receive a form submission, so no form is offered.
 const whatsAppLink = `https://wa.me/${HOTEL.whatsapp}?text=${encodeURIComponent(
-  `Hello ${HOTEL.name}! I would like to check availability.\n\nCheck-in:\nCheck-out:\nGuests:\nRoom preference:`
+  `Hello ${HOTEL.name}! I would like to check room availability. Could you let me know what's open for my dates?`
 )}`;
 
 export default function Contact() {
