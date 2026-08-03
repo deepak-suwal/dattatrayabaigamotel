@@ -18,7 +18,7 @@ export default function About() {
                 src="/images/exterior-night.jpg"
                 width={900}
                 height={1200}
-                alt="The red-brick facade of Dattatreya Baiga Hotel on Maco Gali"
+                alt="The red-brick facade of Dattatreya Baiga Hotel on Mako Gali"
                 className="w-full h-full object-cover object-[center_38%]"
                 loading="eager"
               />
@@ -67,7 +67,7 @@ export default function About() {
             <div className="w-20 h-1 bg-gold mb-8" />
 
             <p className="text-brown-light leading-relaxed mb-6">
-              Nestled inside the winding heritage alleys of Maco Gali, a few minutes&rsquo; walk from the iconic Dattatreya Temple, {HOTEL.name} invites you to travel back in time. Bhaktapur, the &ldquo;City of Devotees,&rdquo; is renowned for its preservation of ancient Newari arts, pottery, and breathtaking pagoda architecture.
+              Nestled inside the winding heritage alleys of Mako Gali, a few minutes&rsquo; walk from the iconic Dattatreya Temple, {HOTEL.name} invites you to travel back in time. Bhaktapur, the &ldquo;City of Devotees,&rdquo; is renowned for its preservation of ancient Newari arts, pottery, and breathtaking pagoda architecture.
             </p>
 
             <p className="text-brown-light leading-relaxed mb-8">
@@ -84,7 +84,7 @@ export default function About() {
                 </div>
                 <div>
                   <h3 className="font-semibold text-brown text-base">Perfect Location</h3>
-                  <p className="text-xs text-brown-light">Maco Gali, Dattatreya Square</p>
+                  <p className="text-xs text-brown-light">Mako Gali, Dattatreya Square</p>
                 </div>
               </div>
 

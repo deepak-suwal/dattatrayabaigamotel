@@ -72,7 +72,7 @@ export default function Home() {
             "email": HOTEL.email,
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "Maco Gali, Dattatreya Square",
+              "streetAddress": "Mako Gali, Dattatreya Square",
               "addressLocality": "Bhaktapur",
               "addressCountry": "NP",
             },

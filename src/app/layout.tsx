@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     "Dattatreya Baiga Hotel",
     "Bhaktapur Nepal Accommodation",
     "Boutique Hotel Nepal",
-    "Maco Gali",
+    "Mako Gali",
     "Dattatreya Square Hotel",
     "Affordable Hotel Bhaktapur",
     "Newari Heritage Stay",
