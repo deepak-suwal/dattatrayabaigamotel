@@ -53,10 +53,10 @@ export default function TermsPage() {
 
       <Section heading="Check-in and check-out">
         <p>
-          Check-in is from {HOTEL.checkIn} and check-out is by {HOTEL.checkOut}.
-          Early check-in and late check-out may be possible on request and are
-          subject to availability. Late departure without prior agreement may be
-          charged as an additional night.
+          Check-out is by {HOTEL.checkOut}. Please contact us to arrange your
+          arrival time. Late check-out may be possible on request and is subject
+          to availability; departure after the check-out time without prior
+          agreement may be charged as an additional night.
         </p>
         <p>
           All guests must present valid identification at check-in, as required

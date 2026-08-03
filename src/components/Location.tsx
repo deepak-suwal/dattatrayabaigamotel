@@ -15,7 +15,7 @@ export default function Location() {
           </h2>
           <div className="ornament" />
           <p className="text-brown-light text-sm sm:text-base mt-4">
-            We are located in Maco Gali, a short walk east of the historic Dattatreya Square in Bhaktapur. Temples, pottery markets, and ancient alleys are all within easy reach of your room.
+            We are located in Mako Gali, a short walk east of the historic Dattatreya Square in Bhaktapur. Temples, pottery markets, and ancient alleys are all within easy reach of your room.
           </p>
         </div>
 

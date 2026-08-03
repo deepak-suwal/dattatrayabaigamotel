@@ -123,10 +123,6 @@ export default function Contact() {
               {/* Stay details */}
               <dl className="mt-8 pt-7 border-t border-cream space-y-3 text-sm">
                 <div className="flex justify-between gap-4">
-                  <dt className="text-brown-light">Check-in</dt>
-                  <dd className="font-semibold text-brown">{HOTEL.checkIn}</dd>
-                </div>
-                <div className="flex justify-between gap-4">
                   <dt className="text-brown-light">Check-out</dt>
                   <dd className="font-semibold text-brown">{HOTEL.checkOut}</dd>
                 </div>
@@ -140,9 +136,8 @@ export default function Contact() {
                 <span className="font-semibold text-brown">
                   Booking direct
                 </span>{" "}
-                gets you our lowest rates, free early check-in subject to
-                availability, and help arranging airport transfers and heritage
-                tours.
+                gets you our lowest rates, flexible arrival times, and help
+                arranging airport transfers and heritage tours.
               </p>
             </div>
           </div>

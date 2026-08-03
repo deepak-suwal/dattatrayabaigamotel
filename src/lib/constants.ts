@@ -4,14 +4,13 @@ export const HOTEL = {
   tagline: "Heritage Roots. Modern Comfort. Warm Hospitality.",
   description:
     "Experience the charm of ancient Bhaktapur from a quiet lane near Dattatreya Square. A boutique hotel offering warm hospitality, modern comforts, and authentic Newari heritage.",
-  address: "Maco Gali, Dattatreya Square, Bhaktapur, Nepal",
+  address: "Mako Gali, Dattatreya Square, Bhaktapur, Nepal",
   phone: "+977 9860335861",
   phoneAlt: "+977 9849576997",
   phoneAlt2: "+977 9761807724",
   whatsapp: "9779860335861",
-  email: "dilipbasukala99@gmail.com",
-  checkIn: "2:00 PM",
-  checkOut: "11:00 AM",
+  email: "basukaladilip@gmail.com",
+  checkOut: "12:00 noon",
   priceRange: "NPR 1,500 – NPR 2,000",
   // Embedded map centred on the hotel's verified Google Maps listing
   googleMapsUrl:
@@ -85,7 +84,7 @@ export const GALLERY_IMAGES = [
     src: "/images/entrance.jpg",
     width: 1400,
     height: 700,
-    alt: "The hotel entrance on Maco Gali at dusk",
+    alt: "The hotel entrance on Mako Gali at dusk",
     span: "large",
   },
   {
@@ -139,11 +138,11 @@ export const GALLERY_IMAGES = [
   },
 ] as const;
 
-// Ordered nearest-first. Walking times derived from the hotel's verified map
-// pin (27.672872, 85.4353302) plus a detour allowance for the old-town alleys.
+// Ordered nearest-first. The two nearest times are confirmed by the owner;
+// the rest are estimates and should be checked on the ground.
 export const LANDMARKS = [
-  { name: "Peacock Window", distance: "5 min walk" },
-  { name: "Dattatreya Temple", distance: "5 min walk" },
+  { name: "Peacock Window", distance: "2 min walk" },
+  { name: "Dattatreya Temple", distance: "2 min walk" },
   { name: "Nyatapola Temple", distance: "10 min walk" },
   { name: "Pottery Square", distance: "12 min walk" },
   { name: "Bhaktapur Durbar Square", distance: "12 min walk" },
