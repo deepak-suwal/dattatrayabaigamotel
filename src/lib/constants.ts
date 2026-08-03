@@ -9,7 +9,7 @@ export const HOTEL = {
   phoneAlt: "+977 9849576997",
   phoneAlt2: "+977 9761807724",
   whatsapp: "9779860335861",
-  email: "basukaladilip@gmail.com",
+  email: "basukaladilip439@gmail.com",
   checkOut: "12:00 noon",
   priceRange: "NPR 1,500 – NPR 2,000",
   // Embedded map centred on the hotel's verified Google Maps listing
