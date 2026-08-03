@@ -11,7 +11,7 @@ export default function Hero() {
       <img
         src="/images/hero.jpg"
         width={1920}
-        height={1094}
+        height={981}
         alt="Dattatreya Baiga Hotel — pool terrace with Himalayan and pagoda views"
         className="absolute inset-0 w-full h-full object-cover object-top"
         loading="eager"
