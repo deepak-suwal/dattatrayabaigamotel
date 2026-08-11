@@ -63,7 +63,7 @@ export default function Home() {
             "name": HOTEL.name,
             "description": HOTEL.description,
             "image": [
-              `${SITE_URL}/images/exterior-night.jpg`,
+              `${SITE_URL}/images/exterior.jpg`,
               `${SITE_URL}/images/room-deluxe.jpg`,
               `${SITE_URL}/images/reception.jpg`,
             ],

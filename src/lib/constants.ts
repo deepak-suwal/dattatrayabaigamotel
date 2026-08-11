@@ -91,7 +91,7 @@ export const GALLERY_IMAGES = [
     src: "/images/room-deluxe.jpg",
     width: 1400,
     height: 900,
-    alt: "Deluxe Room with queen bed and writing desk",
+    alt: "Deluxe Room with queen bed",
     span: "normal",
   },
   {
@@ -105,7 +105,7 @@ export const GALLERY_IMAGES = [
     src: "/images/room-standard.jpg",
     width: 1400,
     height: 900,
-    alt: "Standard Room with warm terracotta walls",
+    alt: "Standard Room with warm red walls",
     span: "large",
   },
   {
@@ -116,10 +116,10 @@ export const GALLERY_IMAGES = [
     span: "normal",
   },
   {
-    src: "/images/exterior-night.jpg",
-    width: 900,
-    height: 1200,
-    alt: "The red-brick facade lit up at night",
+    src: "/images/exterior.jpg",
+    width: 1000,
+    height: 1400,
+    alt: "The red-brick facade of Dattatreya Baiga Hotel",
     span: "normal",
   },
   {
@@ -127,6 +127,13 @@ export const GALLERY_IMAGES = [
     width: 1200,
     height: 900,
     alt: "Guest lounge with sofa seating",
+    span: "normal",
+  },
+  {
+    src: "/images/towel-styling.jpg",
+    width: 1200,
+    height: 900,
+    alt: "Housekeeping's signature towel styling",
     span: "normal",
   },
   {
