@@ -28,7 +28,7 @@ export default function Hero() {
       <div className="relative z-10 w-full px-6 sm:px-10 pb-12 sm:pb-14 pt-32">
         <div className="max-w-3xl mx-auto text-center">
           <h1 className="font-heading text-3xl sm:text-4xl lg:text-5xl xl:text-[3.5rem] font-bold text-white leading-[1.1] mb-4 drop-shadow-xl">
-            Dattatreya Baiga <span className="text-gold">Hotel</span>
+            Dattatreya Baiga Hotel
           </h1>
 
           {/* Gold rule */}
