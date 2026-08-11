@@ -15,11 +15,11 @@ export default function About() {
             {/* Main large image */}
             <div className="col-span-2 img-zoom rounded-2xl shadow-xl overflow-hidden" style={{ height: "320px" }}>
               <img
-                src="/images/exterior-night.jpg"
-                width={900}
-                height={1200}
+                src="/images/exterior.jpg"
+                width={1000}
+                height={1400}
                 alt="The red-brick facade of Dattatreya Baiga Hotel on Mako Gali"
-                className="w-full h-full object-cover object-[center_38%]"
+                className="w-full h-full object-cover object-top"
                 loading="eager"
               />
             </div>
@@ -40,7 +40,7 @@ export default function About() {
                 src="/images/room-deluxe.jpg"
                 width={1400}
                 height={900}
-                alt="Deluxe Room with queen bed and writing desk"
+                alt="Deluxe Room with queen bed"
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
